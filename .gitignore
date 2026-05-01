@@ -1,0 +1,20 @@
+# Build
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.user
+CMakeSettings.json
+
+# Compiled
+*.o
+*.obj
+*.exe
+*.dll
+
+# Logs
+*.log
+build_log.txt
+test.cpp
